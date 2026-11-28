@@ -345,29 +345,7 @@
             line-height: 1.6;
         }
 
-        /* 手机端适配 */
-        @media (max-width: 768px) {
-            .split-layout { flex-direction: column; }
-            .sticky-model { position: relative; width: 100%; top: 0; height: 50vh; }
-            .scroll-text { width: 100%; padding: 20px; gap: 40px; }
-            .spec-block { padding: 30px 20px; }
-            .spec-block h2 { font-size: 28px; }
-            .feature-grid { grid-template-columns: 1fr; }
-        }
-
-        /* 底部信息 */
-        .footer-info {
-            margin-top: 100px; 
-            color: #29292942;
-            font-size: 14px;
-            line-height: 1.5;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
        
-
         /* 手机端适配 */
         @media (max-width: 768px) {
             .hero-title { font-size: 40px; }
@@ -376,10 +354,34 @@
             model-viewer { height: 50vh; }
             img[alt="Macbook-Irad"] { width: 90% !important; } 
             
-            /* Others 页面手机端变单列 */
+            /* Others 页面 */
             .grid-container { grid-template-columns: 1fr; } 
             .big-card { min-height: 400px; padding: 30px 20px;}
             .big-card h2 { font-size: 28px; }
+
+            
+            .split-layout {
+                flex-direction: column; /* 变成上下排列 */
+            }
+            .sticky-model {
+                position: relative; 
+                width: 100%;
+                top: 0;
+                height: 50vh; 
+            }
+            .scroll-text {
+                width: 100%;
+                padding: 20px;
+                gap: 40px; 
+            }
+            .spec-block { padding: 30px 20px; }
+            .spec-block h2 { font-size: 28px; }
+            .feature-grid { grid-template-columns: 1fr; }
+
+            .game-ing{
+                width: 120% !important;
+                height: auto;
+            }
         }
     </style>
 </head>
@@ -512,7 +514,7 @@
          <h1 style="scale: 1.4;">Play whatever you want</h1>
          <p style="margin-top: 20px; scale: 1.1;">Play and simulate your games with high quality graphics</p>
          <div class="apple-btn">
-        <img src="picture/Irad1游戏画面测试_1.png" alt="iRad Pro Gameing" width="1400px" >
+        <img src="picture/Irad1游戏画面测试_1.png" alt="iRad Pro Gameing" class="game-ing" width="1400px" >
         </div>
     </div>
 
